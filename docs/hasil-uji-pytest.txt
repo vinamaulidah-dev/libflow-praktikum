@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/v/bin/python
+configfile: pyproject.toml
+testpaths: tests
+plugins: langsmith-0.18.3, anyio-4.16.0
+collecting ... collected 12 items
+
+tests/test_guardrails.py::test_borrow_guardrail_flags_fine PASSED        [  8%]
+tests/test_guardrails.py::test_borrow_guardrail_allows_clean_member PASSED [ 16%]
+tests/test_guardrails.py::test_booking_guardrail_flags_over_two_hours PASSED [ 25%]
+tests/test_guardrails.py::test_booking_guardrail_allows_two_hours_clean PASSED [ 33%]
+tests/test_latihan.py::test_booking_terlalu_jauh_butuh_persetujuan PASSED [ 41%]
+tests/test_latihan.py::test_booking_besok_lolos PASSED                   [ 50%]
+tests/test_library_service.py::test_borrow_book_updates_stock_and_is_idempotent PASSED [ 58%]
+tests/test_library_service.py::test_borrow_book_blocked_for_member_with_fine PASSED [ 66%]
+tests/test_library_service.py::test_room_booking_detects_conflict_and_suggests_alternatives PASSED [ 75%]
+tests/test_library_service.py::test_room_booking_idempotent_and_pdf_created PASSED [ 83%]
+tests/test_library_service.py::test_fault_injection_raises_service_unavailable PASSED [ 91%]
+tests/test_library_service.py::test_thread_memory_persists_in_order PASSED [100%]
+
+============================== 12 passed in 0.53s ==============================
